@@ -20,3 +20,4 @@
 *.7z binary
 *.7z.* binary
 *.xlsx binary
+*.jsonl binary
