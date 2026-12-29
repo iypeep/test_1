@@ -39,3 +39,5 @@
   与 `10_实测框架/`（现场五张 CSV + 填写纪律 + 判定口径）；移除已被取代的旧 7z；文本统一 LF。
 - 2026-12-29：`omp-sessions/` 转存 2026-12-26 之后活跃的 23 个 OMP 会话（含刷新 `2026-12-16_01a27ea4`），
   cookie / JWT / API key / 数据库连接串口令统一替换为 `REDACTED`，并新增 `omp-sessions/README.md` 索引。
+- 2026-12-29：刷新 `omp-sessions/2026-12-29_01a2c0e8/`（SOUL 拉取、APPEND_SYSTEM 同步、OMP 长期记忆配置、历史对话回溯导入），
+  新增 `SUMMARY.md` 工作摘要并按同一脱敏口径重生成 JSONL / `conversation.md` / README。

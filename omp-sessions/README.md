@@ -5,7 +5,7 @@
 
 | 目录 | 标题 | Session ID | 时间范围（UTC） | JSONL 大小 |
 | --- | --- | --- | --- | ---: |
-| [`2026-12-29_01a2c0e8/`](2026-12-29_01a2c0e8/README.md) | 📜 SOUL: Pull GitHub soul.md open-source update | `01a2c0e8` | 2026-12-29 08:27 ~ 2026-12-29 08:51 UTC | 0.40 MiB |
+| [`2026-12-29_01a2c0e8/`](2026-12-29_01a2c0e8/README.md) | 📜 SOUL: Pull GitHub soul.md open-source update | `01a2c0e8` | 2026-12-29 08:27 ~ 2026-12-29 11:45 UTC | 3.62 MiB |
 | [`2026-12-29_01a2c0cc-55ec/`](2026-12-29_01a2c0cc-55ec/README.md) | 🗄️ ARCH: Archive recent OMP chats to GitHub | `01a2c0cc` | 2026-12-29 07:55 ~ 2026-12-29 08:58 UTC | 1.05 MiB |
 | [`2026-12-29_01a2c0cc-55c2/`](2026-12-29_01a2c0cc-55c2/README.md) | 🖥️ DSH: 修复 DSH Tauri 无法启动 | `01a2c0cc` | 2026-12-29 07:55 ~ 2026-12-29 08:26 UTC | 0.79 MiB |
 | [`2026-12-29_01a2c0c9/`](2026-12-29_01a2c0c9/README.md) | ⏳ OMP: Fix omp waiting for first event | `01a2c0c9` | 2026-12-29 07:52 ~ 2026-12-29 08:13 UTC | 1.34 MiB |
