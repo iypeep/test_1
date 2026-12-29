@@ -11,6 +11,7 @@
 | [`hardware/`](hardware/) | [`STM32F407VET6-LQFP100-SMT托盘选型.md`](hardware/STM32F407VET6-LQFP100-SMT托盘选型.md)（JEDEC 华夫盘 / 3D 打印摆放盘 / 回流焊载具）；[`lumenpnp/`](hardware/lumenpnp/README.md)：LumenPnP 贴片机非阻容小批量物料的供料方案 + 打印成本计算脚本与结果 | 参考资料 |
 | [`RFID读取评估_2026-10-21/`](RFID读取评估_2026-10-21/README.md) | 7H3AA-PALLET 卡通箱 RFID 读取能力评估：六项要求（3D 放置方式 / 模组手册对比 / 距离 / 增益 / 厂家 / 箱型）+ 8 页汇报 PPT + 实测填表框架（R3–R6 为模型预测，标注清楚） | 报告 + 框架 |
 | [`docs/`](docs/) | `omp`（oh-my-pi）斜杠命令速查 v18.2.3 —— 79 个内置命令 | 参考资料 |
+| [`omp-sessions/`](omp-sessions/README.md) | OMP 原始会话 JSONL 与 Markdown 导出（截至 2026-12-29 共 23 个会话），供另一台设备 `omp -r` 继续；凭据已脱敏 | 工作记录（公开仓库，注意脱敏） |
 | [`notes/`](notes/) | `riscv32-nemu/`：ICS-PA 给 NEMU 加 riscv32 时的反汇编与运行日志 | 调试留档 |
 | [`personal/`](personal/) | 个人简历 PDF | 私有资料（注意本仓库为 public） |
 
@@ -36,3 +37,5 @@
 - 2026-10-22：`RFID读取评估_2026-10-21/` 由单一 7z 展开为可浏览文件树 —— 新增 `09_报告/`
   （六项要求版报告 MD/PPTX/PDF + 11 张图 + `_sim` 预测结果 + `_build` 全部生成脚本，含 Blender 3D 场景脚本）
   与 `10_实测框架/`（现场五张 CSV + 填写纪律 + 判定口径）；移除已被取代的旧 7z；文本统一 LF。
+- 2026-12-29：`omp-sessions/` 转存 2026-12-26 之后活跃的 23 个 OMP 会话（含刷新 `2026-12-16_01a27ea4`），
+  cookie / JWT / API key / 数据库连接串口令统一替换为 `REDACTED`，并新增 `omp-sessions/README.md` 索引。
